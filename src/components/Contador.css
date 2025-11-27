@@ -1,0 +1,8 @@
+.contador {
+    display: flex   ;
+    text-align: center;
+    justify-content: center;
+    margin-top: 20px;   
+    gap: 1.5rem;
+    color: rgb(165, 200, 26);
+}

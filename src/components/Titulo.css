@@ -1,0 +1,15 @@
+.titulo-principal {
+    font-size: 2.5em;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    color: #1b72b0;
+    margin-bottom: 20px;
+    text-align: center;
+    
+}
+.rojo {
+    color: #bb1919;
+}
+.azul {
+    color: #1919bb;
+}
